@@ -1,2 +1,2 @@
-# m-dulo-1
+# modulo-1
 Atividade referente ao módulo 1 de cientista de dados da EBAC
